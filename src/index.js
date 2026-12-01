@@ -12,7 +12,7 @@ const client = new Client({
 
 // Configurações fixas direto no script
 const CONFIG_BOT = {
-  ID_CARGO_ALVO: "995178069222510642", 
+  ID_CARGO_ALVO: "1577114149690015785", 
   PREFIXO_NOME: "Turista. ",           
 };
 

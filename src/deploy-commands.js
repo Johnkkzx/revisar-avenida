@@ -16,7 +16,7 @@ const token = process.env.TOKEN;
 
 // Validação apenas para o Token que ficou na variável
 if (!token) {
-  console.error("❌ ERRO: O TOKEN está faltando no painel de variáveis do Railway!");
+  console.error("❌ ERRO: O TOKEN está faltando no painel de variáveis do Bot!");
   process.exit(1);
 }
 
